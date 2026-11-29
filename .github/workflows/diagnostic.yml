@@ -1,0 +1,17 @@
+name: Actions Diagnostic
+
+on:
+  push:
+    paths:
+      - '.github/workflows/diagnostic.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify runner allocation
+        run: echo "GitHub Actions runner started successfully"
